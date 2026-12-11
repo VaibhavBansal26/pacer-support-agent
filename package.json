@@ -1,0 +1,17 @@
+{
+  "name": "pacer-support-agent",
+  "version": "1.0.0",
+  "description": "E-commerce support agent: topic routing, grounded FAQ answers (RAG) with no vector store to manage. Runs on Salesforce Agentforce (Agent API) or a local Claude-powered engine with the same architecture.",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test \"test/*.test.js\""
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.20.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0"
+  }
+}

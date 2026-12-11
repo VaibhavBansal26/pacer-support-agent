@@ -1,0 +1,10 @@
+[
+  { "orderNumber": "PS-10234", "email": "alex@example.com", "status": "Shipped", "placedOn": "2026-11-28", "carrier": "UPS", "tracking": "1Z999AA10123456784", "estimatedDelivery": "2026-12-12",
+    "items": [ { "product": "Pacer Stride Runner", "size": "10", "qty": 1, "price": 129.0 } ] },
+  { "orderNumber": "PS-10235", "email": "jordan@example.com", "status": "Delivered", "placedOn": "2026-08-02", "deliveredOn": "2026-08-06", "carrier": "FedEx", "tracking": "612999AA1012",
+    "items": [ { "product": "Pacer Trail Climber", "size": "9", "qty": 1, "price": 149.0 }, { "product": "Pacer Everyday Sock 3-Pack", "size": "M", "qty": 1, "price": 18.0 } ] },
+  { "orderNumber": "PS-10236", "email": "sam@example.com", "status": "Processing", "placedOn": "2026-12-09",
+    "items": [ { "product": "Pacer Court Classic", "size": "8", "qty": 2, "price": 89.0 } ] },
+  { "orderNumber": "PS-09811", "email": "riley@example.com", "status": "Delivered", "placedOn": "2025-06-14", "deliveredOn": "2025-06-18", "carrier": "USPS", "tracking": "9400111899223",
+    "items": [ { "product": "Pacer Metro Walker", "size": "11", "qty": 1, "price": 99.0 } ] }
+]

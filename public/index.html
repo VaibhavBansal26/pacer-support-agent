@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pacer Shoes</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="#">Pacer<span>.</span></a>
+    <nav class="filters" aria-label="Categories">
+      <button class="filter active" data-cat="all">All</button>
+      <button class="filter" data-cat="running">Running</button>
+      <button class="filter" data-cat="casual">Casual</button>
+      <button class="filter" data-cat="sport">Sport</button>
+      <button class="filter" data-cat="lifestyle">Lifestyle</button>
+    </nav>
+    <button class="cart-btn" id="cartBtn" aria-label="Open cart">Cart <span id="cartCount">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Shoes that keep pace.</h1>
+      <p>Free shipping over $75 · 30-day returns · 12-month warranty</p>
+    </section>
+    <section class="grid" id="grid" aria-live="polite"></section>
+  </main>
+
+  <aside class="cart" id="cart" aria-hidden="true">
+    <div class="cart-head"><h2>Your cart</h2><button class="icon" id="cartClose" aria-label="Close cart">×</button></div>
+    <ul id="cartItems"></ul>
+    <div class="cart-foot"><span>Total</span><strong id="cartTotal">$0.00</strong></div>
+    <p class="muted small">Demo store: checkout is disabled.</p>
+  </aside>
+
+  <button class="chat-fab" id="chatFab" aria-label="Open support chat">Need help?</button>
+  <section class="chat" id="chat" aria-hidden="true" aria-label="Support chat">
+    <div class="chat-head">
+      <div>
+        <strong>Pacer Support</strong>
+        <div class="small" id="chatMode">connecting…</div>
+      </div>
+      <div class="chat-actions">
+        <label class="small toggle"><input type="checkbox" id="traceToggle" checked /> trace</label>
+        <button class="icon" id="chatReset" title="New conversation" aria-label="New conversation">↻</button>
+        <button class="icon" id="chatClose" aria-label="Close chat">×</button>
+      </div>
+    </div>
+    <div class="chat-log" id="chatLog" aria-live="polite"></div>
+    <div class="suggestions" id="suggestions">
+      <button>Do you ship to Canada?</button>
+      <button>Where is order PS-10234?</button>
+      <button>My sole is coming off</button>
+    </div>
+    <form class="chat-input" id="chatForm">
+      <input id="chatText" autocomplete="off" placeholder="Ask about shipping, returns, an order…" maxlength="2000" />
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <script src="app.js" type="module"></script>
+</body>
+</html>
